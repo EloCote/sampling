@@ -44,26 +44,27 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+Scenario 1:
+The purpose of the survey is to understand why there is a high turnover of employees occupying entry- and lower-level positions in the tech company. To do so, a stratified sample of employees occupying entry- and lower-level positions will be collected to answer a questionnaire about their job satisfaction. More specifically, a random sample of employees will be collected within each department, which represent the stratum. To identify which issues might cause the turnover, questions are asked about their level of satisfacton towards their supervisor, co-workers and tasks/responsibilities within the company.
+
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+The target population are the employees of the tech company who are occupying entry- and lower-level positions. The sampling frame are randomly sampled employees of the tech company who occupy entry- and lower-level positions who received an email asking them to answer the questionnaire anonymously. The sampling units are each employee who received the email and the observational units are the ones who completed it.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. How long have you been working for this company? 1. less than a year, 2. 1 to 3 years, 3. More than 3 years
+2. In which department are you working?
+3. Overall, how satisfied are you with your job? 1. Not at all satisfied to 7. Really satisfied
+4. How would you describe your relationship with your supervisor? 1. Not at all satisfying to 7. Really satisfying
+5. Do you feel supported by your supervisor? 1. Not at all to 7. A lot
+6. How would you describe your relationship with your co-workers? 1. Not at all satisfying to 7. Really satisfying
+7. Are you satisfied with the tasks and responisbilities assigned to you in the context of your job? 1. Not at all satisfied to 7. Really satisfied
+8. What changes could be implemented in your department to improve your workplace satisfaction. Please write your thoughts below.
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +72,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Stratified sampling, with the strata being geographic areas. Within each stratum, they selected a random sample without replacement.
+2. Sample size: 16,149
+3. Target population: All individuals above 15 years old in Canada (excluding residents of the Yukon, Northwest Territories, and Nunavut and full-time residents of institutions).
+4. Sampling frame: Individuals above 15 years old living in Canada whose residence is listed on the "Adress Register" or/and whose telephone number was available to Statistics Canada.
+5. Survey mode(s): Electronic questionnaire or telephone interview.
+6. Timeline: September 4th to December 28th, 2018.
+7. Response rate: 41.9%
+8. Weights: Weights were included to adjust for households having a greater probability to be selected in the sample and to represent non-responding telephone numbers. They also included a "person weight" to account for the number of persons living in each household. This "person weight" was then adjusted to reflect the population counts within each stratum, as well as income and age-sex population distributions within each province. 
+9. Data processing: The data was captured through an electronic survey completed by participants themselves or interviewers. The answers to open-ended questions were coded into categories, the responses related to topics such as occupation, language and religion used standard classification systems used in other surveys, and the coding of responses pertaining to organizations followed the International Classification of Nonprofit Organizations (ICNPO). Some items and variables were combined to create new variables for data analysis.
+10. Cleaning, imputation, etc: Duplicates, complete non-responses and out-of-scope responses were removed from the dataset. Some of the missing and incorrect responses were imputed or corrected deterministically, others were coded as "Not stated" or "Valid Skip".
+11. Source of error: Non-responses were an important source of non-sampling errors. Other sources of non-sampling errors were: "Interviewers may misunderstand instructions, respondents may make errors in answering questions, the answers maybe incorrectly entered into the EQ system, and errors may be introduced in the processing and tabulation of the data". Sampling error was estimated using the coefficient of variation (CV).
+12. Limitations, known biases, etc: The non-responses represent a limitation as there might be a selection bias here. The people who refused to answer the survey probably differed than those who were willing to. This could be an issue since the survey is a about giving and volunteering. The people who answered the survey might be more generous and willing to help than those who did not. Thus, the sample might not accurately reflect the target population and introduce biased estimates.
+13. Link to documentation and any additional sources used: I used the pdf found on this webpage (in the folder "guide"): https://www150.statcan.gc.ca/n1/pub/45-25-0001/cat5/c33_2018.zip 
 ```
 
 ## Rubric
